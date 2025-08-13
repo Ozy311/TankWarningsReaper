@@ -1,0 +1,8 @@
+## Interface: 11303
+## Title: TankWarningsReaper
+## Version: 0.1.0
+## Notes: Tank warnings with typed miss announcements and first-resist AoE handling
+## SavedVariables: TankWarningsReaperSV
+
+TankWarningsReaper.xml
+
